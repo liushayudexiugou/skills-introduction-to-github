@@ -1,0 +1,99 @@
+﻿  chess.cpp
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.h(12,30): warning C4083: 应输入“newline”；找到标识符“；”
+  (编译源文件“chess.cpp”)
+  
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\interface.h(11,30): warning C4083: 应输入“newline”；找到标识符“；”
+  (编译源文件“chess.cpp”)
+  
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\chess.cpp(337,7): warning C4101: “cmap”: 未引用的局部变量
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\chess.cpp(336,30): warning C4101: “num1”: 未引用的局部变量
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\chess.cpp(336,17): warning C4101: “j1”: 未引用的局部变量
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\chess.cpp(336,36): warning C4101: “iSaMove”: 未引用的局部变量
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\chess.cpp(336,13): warning C4101: “i1”: 未引用的局部变量
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\chess.cpp(965,6): warning C4101: “allmove1”: 未引用的局部变量
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\chess.cpp(1445,10): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\chess.cpp(2449,7): warning C4101: “k4”: 未引用的局部变量
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\chess.cpp(2608,50): warning C4101: “ibb”: 未引用的局部变量
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\chess.cpp(2608,45): warning C4101: “iaa”: 未引用的局部变量
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\chess.cpp(2608,41): warning C4101: “jl”: 未引用的局部变量
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\chess.cpp(2608,7): warning C4101: “ff”: 未引用的局部变量
+  interface.cpp
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.h(12,30): warning C4083: 应输入“newline”；找到标识符“；”
+  (编译源文件“interface.cpp”)
+  
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\interface.h(11,30): warning C4083: 应输入“newline”；找到标识符“；”
+  (编译源文件“interface.cpp”)
+  
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\interface.cpp(228,64): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\interface.cpp(259,62): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\interface.cpp(327,67): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\interface.cpp(337,71): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+  main.cpp
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.h(12,30): warning C4083: 应输入“newline”；找到标识符“；”
+  (编译源文件“main.cpp”)
+  
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\interface.h(11,30): warning C4083: 应输入“newline”；找到标识符“；”
+  (编译源文件“main.cpp”)
+  
+  prepare.cpp
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.h(12,30): warning C4083: 应输入“newline”；找到标识符“；”
+  (编译源文件“prepare.cpp”)
+  
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\interface.h(11,30): warning C4083: 应输入“newline”；找到标识符“；”
+  (编译源文件“prepare.cpp”)
+  
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\prepare.cpp(154,60): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+  refreshBoard.cpp
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\interface.h(11,30): warning C4083: 应输入“newline”；找到标识符“；”
+  (编译源文件“refreshBoard.cpp”)
+  
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.h(12,30): warning C4083: 应输入“newline”；找到标识符“；”
+  (编译源文件“refreshBoard.cpp”)
+  
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(40,65): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(49,57): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(51,68): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(75,65): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(84,57): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(86,68): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(112,65): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(162,65): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(171,57): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(173,68): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(199,65): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(254,67): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(278,67): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(303,67): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(310,58): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(312,69): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(314,59): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(316,71): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(332,67): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(402,65): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(431,65): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(440,57): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(442,68): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(466,65): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(475,57): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(477,68): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(518,65): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(549,65): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(558,57): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(560,68): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(591,65): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(624,67): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(644,67): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(669,67): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(675,59): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(677,39): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(679,58): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(681,38): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(697,67): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(730,65): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(776,65): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\chess\refreshBoard.cpp(755,6): warning C4101: “sfen”: 未引用的局部变量
+  正在生成代码
+  Previous IPDB not found, fall back to full compilation.
+  All 188 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  已完成代码的生成
+  chess.vcxproj -> C:\Users\liush\Desktop\Military-chess-master-副本\Military-chess-master\x64\Release\chess.exe
